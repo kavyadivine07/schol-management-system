@@ -1,0 +1,121 @@
+.page-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6f9;
+}
+
+.timetable-wrapper {
+  flex: 1;
+  margin-left: 240px;
+  padding: 30px;
+}
+
+.timetable-wrapper h1 {
+  font-size: 32px;
+  color: #2c3e50;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Top Controls */
+.timetable-wrapper > select,
+.timetable-wrapper > input[type="date"] {
+  width: 250px;
+  padding: 12px;
+  margin-right: 15px;
+  margin-bottom: 20px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  font-size: 15px;
+  background: white;
+  outline: none;
+}
+
+.timetable-wrapper > select:focus,
+.timetable-wrapper > input[type="date"]:focus {
+  border-color: #3498db;
+}
+
+/* Table */
+.timetable-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.timetable-table thead {
+  background: #2c3e50;
+  color: white;
+}
+
+.timetable-table th {
+  padding: 15px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.timetable-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+
+.timetable-table tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+.timetable-table tbody tr:hover {
+  background: #eef6ff;
+}
+
+/* Dropdowns inside table */
+.timetable-table select {
+  width: 100%;
+  min-width: 180px;
+  padding: 8px;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  background: white;
+  font-size: 14px;
+}
+
+.timetable-table select:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+/* Save Button */
+.save-btn {
+  margin-top: 25px;
+  padding: 12px 30px;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.save-btn:hover {
+  background: #219150;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .timetable-wrapper {
+    margin-left: 0;
+    padding: 15px;
+  }
+
+  .timetable-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}

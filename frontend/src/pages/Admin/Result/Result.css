@@ -1,0 +1,45 @@
+.result-page {
+  margin-left: 270px;
+  margin-top: 90px;
+  padding: 30px;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.result-page h1 {
+  color: #111111;
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.result-cards {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.result-card {
+  width: 280px;
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.result-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(37,99,235,0.2);
+}
+
+.result-card h2 {
+  color: #45c05b;
+  margin-bottom: 10px;
+}
+
+.result-card p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.5;
+}

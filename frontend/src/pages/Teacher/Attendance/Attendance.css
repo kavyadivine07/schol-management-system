@@ -1,0 +1,34 @@
+.attendance-home {
+  margin-left: 270px;
+  margin-top: 90px;
+  padding: 30px;
+}
+
+.attendance-home h1 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.attendance-cards {
+  display: flex;
+  gap: 25px;
+}
+
+.attendance-card {
+  width: 260px;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.attendance-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.attendance-card h2 {
+  color: #22c55e;
+}

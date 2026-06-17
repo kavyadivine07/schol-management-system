@@ -1,0 +1,58 @@
+.about-page {
+  display: flex;
+}
+
+/* SHIFT CONTENT RIGHT (SIDEBAR SPACE) */
+.about-main {
+  margin-left: 250px;
+  width: calc(100% - 250px);
+  padding: 25px;
+  background: #f5f7fb;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* HERO */
+.about-hero {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: white;
+  padding: 35px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.about-hero h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+/* SECTIONS */
+.about-section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.about-section h2 {
+  color: #1f2937;
+  margin-bottom: 10px;
+}
+
+.about-section p,
+.about-section li {
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.about-section ul {
+  padding-left: 20px;
+}
+
+/* FOOTER */
+.about-footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #6b7280;
+}

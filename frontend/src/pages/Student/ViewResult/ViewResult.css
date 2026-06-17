@@ -1,0 +1,33 @@
+.view-result-container {
+  margin-left: 220px;
+  padding: 20px;
+}
+
+.result-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+}
+
+.result-table th,
+.result-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.result-table th {
+  background: #34495e;
+  color: white;
+}
+
+.grade {
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: white;
+}
+
+.grade.A { background: green; }
+.grade.B { background: orange; }
+.grade.C { background: red; }

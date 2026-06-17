@@ -1,0 +1,57 @@
+.page {
+  display: flex;
+  
+}
+
+.container {
+  margin-left: 0;
+  padding: 20px;
+  width: 100%;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.addBtn {
+  background: #4CAF50;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  margin-bottom: 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.table th,
+.table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.table th {
+  background: #f4f4f4;
+}
+
+button {
+  margin: 3px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.active {
+  background: green;
+  color: white;
+}
+
+.inactive {
+  background: red;
+  color: white;
+}

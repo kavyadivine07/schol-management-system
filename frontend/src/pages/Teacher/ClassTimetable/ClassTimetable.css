@@ -1,0 +1,130 @@
+.view-timetable-wrapper {
+  flex: 1;
+  margin-left: 260px;
+  padding: 30px;
+  background: #f4f6f9;
+  min-height: 100vh;
+}
+
+.view-timetable-wrapper h1 {
+  margin-bottom: 25px;
+  color: #1e293b;
+}
+
+.selectors {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.class-selector,
+.date-selector {
+  display: flex;
+  flex-direction: column;
+}
+
+.class-selector label,
+.date-selector label {
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.class-selector select,
+.date-selector select {
+  width: 240px;
+  padding: 12px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  background: white;
+  font-size: 14px;
+}
+
+.timetable-info {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.timetable-info h3 {
+  margin: 0;
+  color: #1e293b;
+}
+
+.timetable-info p {
+  margin-top: 6px;
+  color: #64748b;
+}
+
+.table-container {
+  overflow-x: auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.timetable-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.timetable-table th {
+  background: #2563eb;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.timetable-table td {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.timetable-table tr:hover {
+  background: #f8fafc;
+}
+
+.day-column {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.free-period {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.no-data {
+  margin-top: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  color: #64748b;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.header-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.back-btn:hover {
+  background: #3730a3;
+}

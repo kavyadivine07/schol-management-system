@@ -1,0 +1,52 @@
+.timetable-page {
+  margin-left: 270px;
+  margin-top: 90px;
+  padding: 30px;
+  min-height: 100vh;
+  background: #f5f7fb;
+ 
+}
+
+.timetable-page h1 {
+  color: #111111;
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+.timetable-page h1 {
+  display: block;
+  width: 100%;
+}
+
+.timetable-cards {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* CARD (same style as result-card) */
+.timetable-card {
+  width: 280px;
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.timetable-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(37,99,235,0.2);
+}
+
+.timetable-card h2 {
+  color: #45c05b;
+  margin-bottom: 10px;
+}
+
+.timetable-card p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.5;
+}

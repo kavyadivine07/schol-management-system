@@ -1,0 +1,40 @@
+.class-page {
+  margin-left: 250px;
+  padding: 100px 30px 30px;
+}
+
+.class-page h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.class-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.class-card {
+  width: 300px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.class-card:hover {
+  transform: translateY(-5px);
+}
+
+.class-card h2 {
+  margin-bottom: 10px;
+  color: #4CAF50;
+}
+
+.class-card p {
+  color: #666;
+}

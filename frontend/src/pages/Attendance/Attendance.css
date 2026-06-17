@@ -1,0 +1,44 @@
+.attendance-page {
+  margin-left: 270px;
+  margin-top: 90px;
+  padding: 30px;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.attendance-page h1 {
+  font-size: 34px;
+  margin-bottom: 30px;
+  color: #111;
+}
+
+.attendance-cards {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.attendance-card {
+  width: 280px;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  cursor: pointer;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.attendance-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(37,99,235,0.2);
+}
+
+.attendance-card h2 {
+  color: #22c55e;
+  margin-bottom: 10px;
+}
+
+.attendance-card p {
+  color: #64748b;
+}

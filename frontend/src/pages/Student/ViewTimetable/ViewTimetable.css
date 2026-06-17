@@ -1,0 +1,45 @@
+.view-timetable-wrapper {
+  flex: 1;
+  margin-left: 240px;
+  margin-top: 60px;
+  padding: 20px;
+  background: #f4f6f9;
+  min-height: 100vh;
+}
+
+.table-container {
+  background: white;
+  border-radius: 12px;
+  overflow-x: auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.timetable-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.timetable-table th {
+  background: #2563eb;
+  color: white;
+  padding: 15px;
+}
+
+.timetable-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.day-column {
+  font-weight: 600;
+}
+
+.free-period {
+  color: red;
+  font-weight: 600;
+}
+
+.selectors {
+  margin: 20px 0;
+}

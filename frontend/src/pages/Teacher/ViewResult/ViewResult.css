@@ -1,0 +1,97 @@
+/* container */
+.view-result-container {
+  margin-left: 250px;
+  padding: 20px;
+   width: calc(100% - 220px);
+  box-sizing: border-box;
+}
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 220px;
+  width: calc(100% - 220px);
+}
+
+.view-result-container h1 {
+  margin-bottom: 20px;
+}
+
+/* table */
+.result-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.result-table th,
+.result-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.result-table th {
+  background: #4CAF50;
+  color: white;
+}
+
+/* grade badges */
+.grade {
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.grade.A+ {
+  background: #4caf50;
+  color: white;
+}
+
+.grade.A {
+  background: #8bc34a;
+  color: white;
+}
+
+.grade.B {
+  background: #ffc107;
+}
+
+.grade.C {
+  background: #ff9800;
+}
+
+.grade.D {
+  background: #f44336;
+  color: white;
+}
+
+/* buttons */
+.view-btn {
+  padding: 5px 10px;
+  margin-right: 5px;
+  background: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  padding: 5px 10px;
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.view-btn:hover {
+  background: #1976D2;
+}
+
+.delete-btn:hover {
+  background: #d32f2f;
+}

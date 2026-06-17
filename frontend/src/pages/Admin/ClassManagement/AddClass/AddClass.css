@@ -1,0 +1,13 @@
+.selected-subjects {
+  margin-top: 10px;
+}
+
+.subject-chip {
+  display: inline-block;
+  padding: 6px 12px;
+  margin: 5px;
+  background: #4CAF50;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}

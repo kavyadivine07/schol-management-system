@@ -1,0 +1,12 @@
+.dashboard-layout {
+  display: flex;
+}
+
+.dashboard-content {
+  margin-left: 250px;
+  margin-top: 70px;
+  padding: 20px;
+  width: 100%;
+  background: #e3e5ea;
+  min-height: 100vh;
+}
