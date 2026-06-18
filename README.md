@@ -63,30 +63,31 @@ git clone https://github.com/kavyadivine07/school-management-system.git
 cd school-management-system
 ```
 
-##Backend Setup
+## Backend Setup
 ```bash
 cd backend
 npm install
 npm run dev
 ```
 
-##Frontend Setup
+## Frontend Setup
 ```bash
 cd frontend
 npm install
 npm start
 ```
 
-##Frontend runs on:
+## Frontend runs on:
 
 http://localhost:3000
 
-##Backend runs on:
+## Backend runs on:
 
 http://localhost:5000
 
-##Project structure
+## Project structure
 schoolManagement/
+
 ├── backend/
 │   ├── models/
 │   ├── routes/
@@ -103,8 +104,10 @@ schoolManagement/
 │
 └── README.md
 
-##API Overview
+## API Overview
+
 Auth
+
 Method	Endpoint	Description
 POST	/api/auth/register	Register user
 POST	/api/auth/login	Login user
@@ -117,11 +120,18 @@ PUT	/api/students/:id	Update student
 DELETE	/api/students/:id	Delete student
 
 
-##Future Improvements
+## Future Improvements
+
 📧 Email notifications for attendance, results, and announcements
+
 💳 Fee management system with payment tracking
+
 📊 Advanced analytics dashboard for performance insights
+
 📱 Mobile app version (React Native)
+
 ☁️ Cloud deployment (Render / Vercel / AWS)
+
 🧾 Export reports as PDF (students, attendance, results)
+
 🔔 Real-time notifications system
